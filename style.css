@@ -240,3 +240,19 @@ product-img .garment { width: 62%; height: 62%; filter: drop-shadow(0 12px 14px 
 .product-bottom { display: flex; align-items: center; justify-content: space-between; }
 .price { font-family: var(--font-body); font-weight: 700; font-size: 1.25rem; }
 .price-light { color: var(--white); margin: 8px 0 16px; }
+
+.arrivals { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px; }
+.arrival-card {
+  display: flex; gap: 22px; align-items: center;
+  background: #181818; border: 1px solid #2c2c2c;
+  border-radius: var(--radius); padding: 22px;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.arrival-card:hover { border-color: var(--orange); transform: translateY(-4px); }
+.arrival-img {
+  flex: 0 0 120px; height: 120px; display: grid; place-items: center;
+  background: #242424; border-radius: 12px;
+}
+.arrival-img .garment { width: 78%; height: 78%; }
+.arrival-card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.arrival-card p { font-size: 0.9rem; color: #bdbdbd; }
