@@ -183,7 +183,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; }
   padding: 14px 0;
 }
 
-/* ---------- Sections ---------- */
+
 .section { padding: 90px 0; }
 .section-gray { background: var(--gray-100); }
 .section-dark { background: var(--black); color: var(--white); }
@@ -193,7 +193,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; }
 .section-head p { color: var(--gray-600); }
 .section-dark .section-head p { color: #bdbdbd; }
 
-/* ---------- Product cards ---------- */
+
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
