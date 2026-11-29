@@ -316,3 +316,15 @@ product-img .garment { width: 62%; height: 62%; filter: drop-shadow(0 12px 14px 
   width: 22px; height: 22px; line-height: 22px; text-align: center;
   font-size: 0.8rem; background: var(--orange); color: var(--white); border-radius: 50%;
 }
+
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+.contact-card { background: #181818; border: 1px solid #2c2c2c; border-radius: var(--radius); padding: 28px 24px; text-align: center; }
+.contact-card h3 { font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+.contact-card a { text-decoration: underline; text-underline-offset: 4px; }
+.contact-card a:hover { color: var(--orange); }
+
+
+.site-footer { background: #000; color: #9a9a9a; padding: 40px 0; font-size: 0.85rem; }
+.footer-inner { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.footer-inner ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
+.footer-inner ul a:hover { color: var(--orange); }
